@@ -1,0 +1,149 @@
+<resources>
+    <string name="app_name">LiveBuddy</string>
+    <string name="app_subtitle">Real-time speech translation powered by Gemini Live</string>
+    <string name="settings_title">Settings</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">Live Translate</string>
+    <string name="notif_title">Gemini Live Translate</string>
+    <string name="notif_text_running">Translating… tap to open</string>
+    <string name="notif_text_paused">Paused</string>
+
+    <!-- Main -->
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="pause">Pause</string>
+    <string name="clear">Clear</string>
+    <string name="show">Show</string>
+    <string name="hide">Hide</string>
+    <string name="open_settings">Settings</string>
+    <string name="swap_direction">Swap Direction</string>
+    <string name="two_way">Two-way</string>
+    <string name="two_way_on">Two-way on: both languages are translated at once by two sessions, twice the usage. With the translation played aloud from the speaker, the microphone pauses while the phone speaks.</string>
+    <string name="status_idle">Idle</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_no_audio">Connected · no audio detected</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="status_session_setup">Setting up session…</string>
+    <string name="status_disconnected">Disconnected: %1$s</string>
+    <string name="status_reconnecting">Reconnecting in %1$d s (attempt %2$d/%3$d)…</string>
+    <string name="status_reconnecting_now">Reconnecting…</string>
+    <string name="status_network_slow">Network slow · dropped %1$s s of audio</string>
+    <string name="status_reconnect_failed">Reconnect failed: %1$s</string>
+    <string name="status_system_audio_permission">System audio permission required</string>
+    <string name="status_capture_error">Capture error: %1$s</string>
+    <string name="status_capture_app_missing">The app to capture isn\'t installed: %1$s</string>
+    <string name="status_start_failed">Start failed: %1$s</string>
+    <string name="usage_summary">This run %1$s · in %2$s · out %3$s tokens</string>
+    <string name="floating_overlay_idle_hint">Floating caption overlay will appear when running.</string>
+    <string name="floating_overlay_hint">Floating caption overlay will appear on top of other apps.</string>
+
+    <!-- Overlay -->
+    <string name="overlay_close">Close</string>
+    <string name="overlay_resize_top_left">Resize top-left</string>
+    <string name="overlay_resize_top_right">Resize top-right</string>
+    <string name="overlay_resize_bottom_left">Resize bottom-left</string>
+    <string name="overlay_resize_bottom_right">Resize bottom-right</string>
+    <string name="overlay_minimize">Minimize</string>
+    <string name="overlay_expand">Expand</string>
+    <string name="overlay_mode_translation">Trans</string>
+    <string name="overlay_mode_both">Both</string>
+    <string name="overlay_mode_original">Orig</string>
+    <string name="overlay_caption_mode_desc">Switch captions: translation, both, or original</string>
+    <string name="overlay_click_through">Click-through</string>
+    <string name="overlay_click_through_off">Exit click-through</string>
+    <string name="overlay_click_through_hint">Click-through is on: touches now reach the app below. Tap the unlock button or the notification action to exit.</string>
+    <string name="overlay_export">Export captions</string>
+
+    <!-- Transcript export -->
+    <string name="export_chooser_title">Export captions</string>
+    <string name="export_empty">No captions to export yet.</string>
+    <string name="export_failed">Export failed: %1$s</string>
+    <string name="export_format_translation_srt">Translation subtitles (SRT)</string>
+    <string name="export_format_original_srt">Original subtitles (SRT)</string>
+    <string name="export_format_text">Bilingual transcript (TXT)</string>
+    <string name="export_save_as">Save as…</string>
+    <string name="export_interrupted">The export was interrupted. Please try again.</string>
+    <string name="transcript_title">LiveBuddy captions</string>
+    <string name="transcript_exported_at">Exported: %1$s</string>
+    <string name="transcript_session">—— Session started: %1$s ——</string>
+    <string name="delete">Delete</string>
+    <string name="transcript_label_original">Original</string>
+    <string name="transcript_label_translation">Translation</string>
+    <string name="transcript_line">[%1$s] %2$s: %3$s</string>
+
+    <!-- Caption records -->
+    <string name="transcripts">Caption records</string>
+    <string name="transcripts_recent">RECENT · NOT SAVED</string>
+    <string name="transcripts_recent_hint">The last %1$d runs of at least %2$d seconds wait here until you save or discard them; a newer run replaces the oldest. The run in progress shows up once it stops.</string>
+    <string name="transcripts_saved">SAVED</string>
+    <string name="transcripts_saved_location">Text transcripts saved by earlier versions: %1$s</string>
+    <string name="transcripts_empty">None yet.</string>
+    <string name="transcript_kept">Captions of this run were kept. Save them in Caption records on the main screen.</string>
+    <string name="transcript_discard">Discard</string>
+    <string name="transcript_discard_confirm">Discard the captions of this run? They can\'t be recovered.</string>
+    <string name="transcript_delete_confirm">Delete this saved transcript? This can\'t be undone.</string>
+    <string name="transcript_share">Share</string>
+    <string name="transcript_export">Export…</string>
+    <string name="transcript_more">More actions</string>
+    <string name="transcript_save_done">Saved.</string>
+    <string name="transcript_save_failed">Save failed: %1$s</string>
+    <string name="transcript_gone">this run was replaced by a newer one.</string>
+    <string name="transcript_open_failed">Can\'t open the transcript: %1$s</string>
+    <string name="close">Close</string>
+
+    <!-- Settings -->
+    <string name="section_connection">CONNECTION</string>
+    <string name="section_audio">AUDIO</string>
+    <string name="section_appearance">APPEARANCE</string>
+    <string name="app_language">App language</string>
+    <string name="app_language_system">Follow system</string>
+    <string name="section_advanced">ADVANCED</string>
+    <string name="api_key_hint">Paste your Google Gemini API key</string>
+    <string name="api_base_hint">API Base URL (default: Google official)</string>
+    <string name="api_base_invalid">Only https:// or wss:// URLs with a host name are supported (Android blocks plain http).</string>
+    <string name="audio_source">Audio source</string>
+    <string name="audio_source_mic">Microphone</string>
+    <string name="audio_source_system">System audio (loopback)</string>
+    <string name="capture_scope">Capture from</string>
+    <string name="capture_all_apps">All apps</string>
+    <string name="capture_pick_title">Capture only this app</string>
+    <string name="capture_app_not_installed">%1$s (not installed)</string>
+    <string name="capture_app_hint">Some apps don\'t allow their audio to be recorded; picking one of them still captures nothing.</string>
+    <string name="translate_to">Translate to</string>
+    <string name="pair_language">Two-way conversation: other language</string>
+    <string name="pair_language_none">Not used (one-way)</string>
+    <string name="pair_language_hint">Set it to switch the output between the two languages with ⇄ on the overlay and the main screen, or to translate both ways at once with the Two-way switch on the main screen (two sessions, twice the usage).</string>
+    <string name="language_search_hint">Search language…</string>
+    <string name="test_connection">Test connection</string>
+    <string name="testing_connection">Testing…</string>
+    <string name="test_ok">Connection OK — setup accepted.</string>
+    <string name="test_failed">Connection failed: %1$s</string>
+    <string name="playback_volume">Playback volume</string>
+    <string name="echo_playback">Play the translated audio</string>
+    <string name="echo_same_language">Repeat input that is already in the target language</string>
+    <string name="font_size">Caption font size</string>
+    <string name="bg_opacity">Background opacity</string>
+    <string name="caption_mode">Captions</string>
+    <string name="caption_mode_translation">Translation only</string>
+    <string name="caption_mode_both">Translation + original</string>
+    <string name="caption_mode_original">Original (source language) only</string>
+    <string name="latest_only">Show only the latest caption (no history)</string>
+    <string name="latest_sentence_count">Sentences shown</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="settings_unsaved_title">Save your changes?</string>
+    <string name="settings_apply">Apply</string>
+    <string name="settings_discard">Discard</string>
+    <string name="settings_keep_editing">Keep editing</string>
+
+    <!-- Permissions -->
+    <string name="perm_overlay_rationale">Floating caption needs the "Display over other apps" permission.</string>
+    <string name="perm_mic_rationale">Microphone access is required to translate speech.</string>
+    <string name="perm_system_audio_rationale">Capturing system audio requires screen recording permission. No video is captured, only audio.</string>
+
+    <!-- Errors -->
+    <string name="err_no_api_key">Please set your Google Gemini API key in Settings.</string>
+    <string name="err_no_overlay_perm">Floating window permission denied.</string>
+</resources>
